@@ -11,7 +11,7 @@
 
 ***
 
-###  2. Setting up Project
+###  [2. Setting up Project](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Setting-up-a-Project#21-download-project)
 #####  [2.1 Download Project](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Setting-up-a-Project#21-download-project)
 #####  [2.2 Unzip Project](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Setting-up-a-Project#22-unzip-project)
 #####  [2.3 Create Environment](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Setting-up-a-Project#23-create-environment)
@@ -23,7 +23,7 @@
 ***
 
 
-##  3. Using the Program
+##  [3. Using the Program](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program)
 
 ### [3.1 Activate Environment (1.5)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Get-Python#15-activating-environment)
 
