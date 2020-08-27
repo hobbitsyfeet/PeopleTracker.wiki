@@ -65,7 +65,7 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
  To solve this, close the csv that is open in the Spreadsheet Editor such as Excel, and press `Export Data` again. 
 ##### [3.5.5 Data Review and meaning](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#355-data-review-and-meaning)
 #### Video Data
-* ***Frame_Num***: The number of frame the row of data that was recorded.
+* ***Frame_Num***: The number of frame the row of data that was recorded. To get Time(seconds), use Frame_Num/FrameRate.
 * ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot)
 * ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
 * ***Perc_Y***: Percentage of Height where the y coordinate is located (bottom is 100%)
