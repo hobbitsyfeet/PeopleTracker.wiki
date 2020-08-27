@@ -2,7 +2,7 @@
 
 ***
 
-### 1. Get Python
+### [1. Get Python](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Get-Python)
 #####  1.1 Download Python
 #####  1.2 Install Python
 #####  1.3 Install Pip
