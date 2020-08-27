@@ -56,29 +56,29 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
  To solve this, close the csv that is open in the Spreadsheet Editor such as Excel, and press `Export Data` again. 
 ##### [3.5.5 Data Review and meaning](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#355-data-review-and-meaning)
 #### Video Data
-* ***Frame_Num***:
-* ***Pixel_Loc***:
-* ***Perc_X***:
-* ***Perc_Y***:
-* ***Region***:
-* ***Name***:
-* ***Sex***:
-* ***Total_Sec_Rec***:
-* ***Description***:
+* ***Frame_Num***: The number of frame the row of data that was recorded.
+* ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot)
+* ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
+* ***Perc_Y***: Percentage of Height where the y coordinate is located (bottom is 100%)
+* ***Region***: True or False if the dot exists in the region of that frame.
+* ***Name***: Name of the person or Identifier of tracked object.
+* ***Sex***: The sex, male, female or other (neither) of the thing being tracked.
+* ***Total_Sec_Rec***: A calculation duration of how long the object is being tracked for.
+* ***Description***: A visual description of the object being tracked.
 #### Metadata
-* ***FileName***:
-* ***FileType***:
-* ***CreateDate(YYYY:MM:DD HH:MM:SS)*** :
-* ***CreateYear***:
-* ***CreateMonth***:
-* ***CreateDay***:
-* ***CreateHour***:
-* ***CreateMinute***:
-* ***CreateSecond***:
-* ***Width(px)*** :
-* ***Height(px)*** :
-* ***FrameRate***:
-* ***HandlerDescription***:
+* ***FileName***: Name of the video
+* ***FileType***: Filetype of the video (MP4, AVI, MOV, ect.)
+* ***CreateDate(YYYY:MM:DD HH:MM:SS)*** : Create Date with all information in one tab formatted with colons and spaces.
+* ***CreateYear***: Number of year created
+* ***CreateMonth***: Number of month created
+* ***CreateDay***: Number of day created
+* ***CreateHour***: 24-hour based hour created
+* ***CreateMinute***: 0-59 minute created
+* ***CreateSecond***: 0-59 second created
+* ***Width(px)*** : Video source width in pixels
+* ***Height(px)*** : Video source height in pixels
+* ***FrameRate***: Framerate (frames per second) the video is recorded at
+* ***HandlerDescription***: A Handler description of the video. This is useful for defining what type of camera was used.
 
 ***
 
