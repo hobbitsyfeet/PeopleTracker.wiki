@@ -81,3 +81,9 @@
 
 ### 3.9 Log reports and Bugs
 ##### Coming Soon.
+
+***
+
+### 4.0 Updateing the program
+##### 4.1 With Github
+##### 4.2 Without Github
