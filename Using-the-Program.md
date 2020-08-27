@@ -1,4 +1,4 @@
-### [3.1 Activate Environment (1.5)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Get-Python#15-activating-environment)
+### [3.1 Activate Environment (1.6)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Get-Python#16-activating-environment)
 
 ***
 
