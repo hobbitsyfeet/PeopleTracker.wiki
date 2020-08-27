@@ -6,22 +6,30 @@
 * To execute the program, enter `python src/multitracker.py`.
 * Select a video. This can be `mp4`, `avi` and `mov`.
 * You will see the ***Information Window***
+
 ![](images/Information_Window.PNG)
+
 and a ***Video Window*** with your video.
 
 ***
 
 ### [3.3 Add Tab](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#33-add-tab)
 * Click the ***Add Tab*** Button to add a new Tracker.
+
 ![](images/AddTab.png)
+
 ##### [3.3.1 Select a ROI box](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
 * Navigate to the ***Video Window***
 * Click and drag your mouse to create a Rectangle ***Region of Interest (ROI)***
+
 ![](images/SelectNotFinished.PNG)
+
 * Continue correcting your tracker by clicking and dragging your mouse until the region is what you want.
 ##### [3.3.2 When satisfied, press space bar](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#332-when-satisfied-press-space-bar)
 * Press space bar when done. It will turn into a red rectangle, and you will see it moving. It does this because as the frame is not changing, it is continuing to track that object.
+
 ![](images/SelectFinished.PNG)
+
 ##### [3.3.3 Misc Tab Details](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#333-misc-tab-details)
 * You often want to select the entire object, along with some of the surroundings. This allows the tracker to track more accurately, and prevent losing what you are tracking if an object moves partially infront of it.
 * By default, the type of tracker selected is [CSRT](https://arxiv.org/pdf/1611.08461.pdf). As [PyImageSearch](https://www.pyimagesearch.com/2018/07/30/opencv-object-tracking/) describes it, it is accurate, but slower than KCF Tracker. It is selected **by default** because it seems to have a nice balance between performance and speed. There is currently no option to change this in the UI, but this may be available in the future.

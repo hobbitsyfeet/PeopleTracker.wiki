@@ -43,9 +43,8 @@
 ### [3.4 Reset Tracker](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#34-reset-tracker)
 ##### [3.4.1 Click on the Information Window](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#341-click-on-the-information-window)
 ##### [3.4.2 Press Space bar or `Edit->Set Tracker`](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#342-press-space-bar-or-edit-set-tracker)
-##### [3.4.3 Click on the Video Window](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#343-click-on-the-video-window)
-##### [3.4.4 Draw a rectangle](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#344-draw-a-rectangle)
-##### [3.4.5 Press Space Bar to Confirm](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#345-press-space-bar-to-confirm)
+
+[Continue by Selecting a ROI box (3.3.1)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
 
 ***
 
