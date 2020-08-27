@@ -85,6 +85,6 @@
 
 ***
 
-### 4.0 Updateing the program
-##### 4.1 With Github
-##### 4.2 Without Github
+### [4.0 Updateing the program](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Updating-Python)
+##### [4.1 With Github](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Updating-Python#41-with-github)
+##### [4.2 Without Github](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Updating-Python#42-without-github)
