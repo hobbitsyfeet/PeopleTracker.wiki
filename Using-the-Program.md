@@ -3,31 +3,82 @@
 ***
 
 ### [3.2 Execute Program](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#32-execute-program)
+* To execute the program, enter `python src/multitracker.py`.
+* Select a video. This can be `mp4`, `avi` and `mov`.
+* You will see the ***Information Window***
+![](images/Information_Window.PNG)
+and a ***Video Window*** with your video.
 
 ***
 
 ### [3.3 Add Tab](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#33-add-tab)
+* Click the ***Add Tab*** Button to add a new Tracker.
+![](images/AddTab.png)
 ##### [3.3.1 Select a ROI box](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
+* Navigate to the ***Video Window***
+* Click and drag your mouse to create a Rectangle ***Region of Interest (ROI)***
+![](images/SelectNotFinished.PNG)
+* Continue correcting your tracker by clicking and dragging your mouse until the region is what you want.
 ##### [3.3.2 When satisfied, press space bar](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#332-when-satisfied-press-space-bar)
+* Press space bar when done. It will turn into a red rectangle, and you will see it moving. It does this because as the frame is not changing, it is continuing to track that object.
+![](images/SelectFinished.PNG)
 ##### [3.3.3 Misc Tab Details](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#333-misc-tab-details)
+* You often want to select the entire object, along with some of the surroundings. This allows the tracker to track more accurately, and prevent losing what you are tracking if an object moves partially infront of it.
+* By default, the type of tracker selected is [CSRT](https://arxiv.org/pdf/1611.08461.pdf). As [PyImageSearch](https://www.pyimagesearch.com/2018/07/30/opencv-object-tracking/) describes it, it is accurate, but slower than KCF Tracker. It is selected **by default** because it seems to have a nice balance between performance and speed. There is currently no option to change this in the UI, but this may be available in the future.
 
 ***
 
 ### [3.4 Reset Tracker](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#34-reset-tracker)
 ##### [3.4.1 Click on the Information Window](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#341-click-on-the-information-window)
+* Click on the ***Information Window***. If information was being entered, space bar will type instead of activating.
+To avoid this, you can navigate to `read only` then activate and deactivate it. This is a work-around.
 ##### [3.4.2 Press Space bar or `Edit->Set Tracker`](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#342-press-space-bar-or-edit-set-tracker)
-##### [3.4.3 Click on the Video Window](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#343-click-on-the-video-window)
-##### [3.4.4 Draw a rectangle](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#344-draw-a-rectangle)
-##### [3.4.5 Press Space Bar to Confirm](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#345-press-space-bar-to-confirm)
+* Press the `Space Bar` or `Edit->Set Tracker`
+
+[Continue by Selecting a ROI box](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
 
 ***
 
 ### [3.5 Record Data and Export](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#35-record-data-and-export)
 ##### [3.5.1 Add Tracker (3.3)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#33-add-tab)
 ##### [3.5.2 Play Video, Reset position if needed (3.4)](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#34-reset-tracker)
+* If you see  ![](images/ExportDeactivated.PNG) There is no data currently recorded. This means you need to play the video and record data before you can export it.
+* After you play the video with a [tracker set](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#33-add-tab), you will see it turn to ![](images/ExportActivated.PNG)
 ##### [3.5.3 Use Read Only to suppress recording](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#353-use-read-only-to-suppress-recording)
+* Read Only is a useful tool to set whether a tracker is activley recording data, or reading and displaying it to the user. 
+![](images/ReadOnly.png)
+* You will see a Green Dot instead of a Rectanlge and Red Dot for frames where data is recorded when Read-Only is active.
+![](images/ReadOnlyVideo.png)
+* It is best to **Pause** the video and then set Read-Only.
 ##### [3.5.4 When done, Pause and press Export Data](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#354-when-done-pause-and-press-export-data)
+* Pause the video, and click the `Export Data` button. 
+* ***NOTE***: Make sure the file you do not have the `csv` open in an Excel Spreadsheet or you will get an error looking like this: ![](images/PermissionDenied.PNG) in the bottom **Info Log**
+ To solve this, close the csv that is open in the Spreadsheet Editor such as Excel, and press `Export Data` again. 
 ##### [3.5.5 Data Review and meaning](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#355-data-review-and-meaning)
+#### Video Data
+* ***Frame_Num***:
+* ***Pixel_Loc***:
+* ***Perc_X***:
+* ***Perc_Y***:
+* ***Region***:
+* ***Name***:
+* ***Sex***:
+* ***Total_Sec_Rec***:
+* ***Description***:
+#### Metadata
+* ***FileName***:
+* ***FileType***:
+* ***CreateDate(YYYY:MM:DD HH:MM:SS)*** :
+* ***CreateYear***:
+* ***CreateMonth***:
+* ***CreateDay***:
+* ***CreateHour***:
+* ***CreateMinute***:
+* ***CreateSecond***:
+* ***Width(px)*** :
+* ***Height(px)*** :
+* ***FrameRate***:
+* ***HandlerDescription***:
 
 ***
 
