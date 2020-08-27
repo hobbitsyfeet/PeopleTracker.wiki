@@ -48,7 +48,8 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 * Read Only is a useful tool to set whether a tracker is activley recording data, or reading and displaying it to the user. 
 ![](images/ReadOnly.png)
 * You will see a Green Dot instead of a Rectanlge and Red Dot for frames where data is recorded when Read-Only is active.
-![](images/ReadOnlyVideo.png)
+![](images/ReadOnlyVideo.PNG)
+
 * It is best to **Pause** the video and then set Read-Only.
 ##### [3.5.4 When done, Pause and press Export Data](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#354-when-done-pause-and-press-export-data)
 * Pause the video, and click the `Export Data` button. 
