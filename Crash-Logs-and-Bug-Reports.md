@@ -1,6 +1,7 @@
 #### Crash Reports and Logs
-When you perform actions, the info log will record information into `CrashLog.txt`. Along with this information is an try-catch block on the main loop of the program designed to print errors into `CrashLog.txt` so you can see and share them.
+When you perform actions, the info log will record information into `CrashLog.txt`. Along with this information is a try-catch block on the main loop of the program designed to print errors into `CrashLog.txt` so you can see and share them.
 For example, it would look something like this without errors.
+
 ![](images/Crash.PNG)
 
 If you do encounter errors, or find that `CrashLog.txt` has something worth noting, please report it to the [Issues Page](https://github.com/hobbitsyfeet/PeopleTracker/issues).
