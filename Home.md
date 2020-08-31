@@ -79,8 +79,9 @@
 
 ***
 
-### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/_new#39-log-reports-and-bugs)
-##### [Coming Soon.]
+### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports)
+#### [3.9.1 Crash Reports and Logs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports#reporting-issues)
+#### [3.9.2 Reporting Issues](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports#reporting-issues)
 
 ***
 
