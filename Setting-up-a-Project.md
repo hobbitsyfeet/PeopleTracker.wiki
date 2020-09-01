@@ -14,6 +14,11 @@
 
 ![Clone.PNG]
 
+Enter your terminal/cmd and navigate to where you want to go.
+* You can do this with Change Directory `cd {Folderpath}` where {Folderpath} is a relative location.
+* To check where you are, print working directory `pwd`
+* To check what folders are available, list them with `ls` (Mac) or `dir`(Windows)
+
 #### 2.2 Unzip Project
 * Extract the .Zip at a location where the project is expected to always be.
 * A suggested location is inside of Documents with a Github folder, containing PeopleTracker-master.
