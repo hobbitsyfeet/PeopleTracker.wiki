@@ -19,7 +19,7 @@ Follow the installer and install it to the default location.
 ***Note***: If you check `pip` can skip [1.3 Install Pip](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Get-Python#13-install-pip)
 ![](images/Installer_Advanced1.PNG)
 
-* If you want to perform an advanced installation (recomended if you need python for other projects) Click Custom Installation. Continue with `Next` and then `Install`.
+* If you want to perform an advanced installation (recommended if you need python for other projects) Click Custom Installation. Continue with `Next` and then `Install`.
 ![](images/Installer_Advanced.PNG)
 
 ***Note:*** When installed, open up a new cmd(Windows) or Terminal(Mac/Linux), and if installed properly, you can type `python` or `python3` if python2 was installed previously.
