@@ -49,4 +49,4 @@ Follow the installer and install it to the default location.
 
 * If activated, you should see `(env)` in the front of your command line.
 
-*** For more information, please look at the Python Documentation [Windows](https://docs.python.org/3/using/windows.html) *** [Mac](https://docs.python.org/3/using/mac.html)
+***For more information, please look at the Python Documentation*** [Windows](https://docs.python.org/3/using/windows.html)  [Mac](https://docs.python.org/3/using/mac.html)
