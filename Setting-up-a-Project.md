@@ -34,6 +34,11 @@ Enter your terminal/cmd and navigate to where you want to go.
 * If you have a new environment `env` you will want to install the project requirements.
 * To do this, navigate to the PeopleTracker-master folder and enter `python -m pip install -r requirements.txt`
 * What this means is that the environment's pip, `python -m pip` is to `install` `-r` requirement file, `requirements.txt`
+
+#### 2.5.1 Install Exiftool for Metadata
+* Visit the [Exiftool site](https://exiftool.org/index.html), It's sketchy I know, but it works.
+* It will come in a zip, unzip it and add it to [PATH (Windows)](https://answers.microsoft.com/en-us/windows/forum/windows_10-other_settings/adding-path-variable/97300613-20cb-4d85-8d0e-cc9d3549ba23) or [.bash_profile (Mac/Linux)](https://askubuntu.com/questions/60218/how-to-add-a-directory-to-the-path) or simply install it with `sudo apt-get install -y exiftool` (Linux)
+
 #### 2.6 Execute Program
 * To execute the program, navigate to PeopleTracker-master folder
 * Enter `python ./src/multitracker.py`
