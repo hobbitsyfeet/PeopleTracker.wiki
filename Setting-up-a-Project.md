@@ -30,6 +30,7 @@ Enter your terminal/cmd and navigate to where you want to go.
 * If these do not pop up, using the `Tab` key is your best friend.
 * If successful, you will see `(env)` at the front of your command line.
 #### 2.5 Install Requirements
+* Before you do this, make sure you upgrade pip before installing with `python -m pip install --upgrade pip`. This prevents future errors.
 * If you have a new environment `env` you will want to install the project requirements.
 * To do this, navigate to the PeopleTracker-master folder and enter `python -m pip install -r requirements.txt`
 * What this means is that the environment's pip, `python -m pip` is to `install` `-r` requirement file, `requirements.txt`
