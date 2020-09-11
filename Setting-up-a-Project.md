@@ -42,3 +42,10 @@ Enter your terminal/cmd and navigate to where you want to go.
 #### 2.6 Execute Program
 * To execute the program, navigate to PeopleTracker-master folder
 * Enter `python ./src/multitracker.py`
+
+
+#### 2.7 Install FFMPEG for Faster Processing
+* Goto [FFMpeg](https://ffmpeg.org/download.html) and install (Static build).
+* Add folder path containing your ffmpeg file to your .bash_profile (Mac/Linux) or Environment Variables PATH (Windows)
+* Test to see if it works by entering `ffmpeg` into your terminal/command line.
+* To convert a file, enter `ffmpeg -i {FILE_NAME} -map_metadata 0 -filter:v fps=fps=30 -vf scale=720:480 -an -tune fastdecode output.mp4` where `{FILE_NAME}` is replaced with your video path.
