@@ -48,4 +48,6 @@ Enter your terminal/cmd and navigate to where you want to go.
 * Goto [FFMpeg](https://ffmpeg.org/download.html) and install (Static build).
 * Add folder path containing your ffmpeg file to your .bash_profile (Mac/Linux) or Environment Variables PATH (Windows)
 * Test to see if it works by entering `ffmpeg` into your terminal/command line.
+- (MAC) `open -a TextEdit ~/.bash_profile` and copy your `pwd` where your ffmpeg is located.
+- (Windows) Settings and search `Environment Variables` -> Edit the system environment variables -> Environment Variables button -> under User Variables edit `Path`. New -> Copy the folder containing FFMpeg.exe, which looks like `ffmpeg-20200729-cbb6ba2-win64-static\ffmpeg-20200729-cbb6ba2-win64-static\bin`
 * To convert a file, enter `ffmpeg -i {FILE_NAME} -map_metadata 0 -filter:v fps=fps=30 -vf scale=720:480 -an -tune fastdecode output.mp4` where `{FILE_NAME}` is replaced with your video path.
