@@ -67,13 +67,24 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 #### Video Data
 * ***Frame_Num***: The number of frame the row of data that was recorded. To get Time(seconds), use Frame_Num/FrameRate.
 * ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot)
+* ***Top_Loc***: A Pair of x and y coordinates at the top of the box, directly above the center.
+* ***Top_Perc***: The percentage of Height where the top Y coordinate is located.
+* ***Bottom_Loc***: A Pair of x and y coordinates at the bottom of the box, directly below the center.
+* ***Bottom_Perc***:The percentage of Height where the bottom Y coordinate is located.
 * ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
-* ***Perc_Y***: Percentage of Height where the y coordinate is located (bottom is 100%)
+* ***Perc_Y***: Percentage of Height where the y coordinate is located (top is 100%)
 * ***Region***: True or False if the dot exists in the region of that frame.
 * ***Name***: Name of the person or Identifier of tracked object.
 * ***Sex***: The sex, male, female or other (neither) of the thing being tracked.
-* ***Total_Sec_Rec***: A calculation duration of how long the object is being tracked for.
+* ***Time_Rec(Hour)***: Number of hours the object is being tracked (HH in HH:MM:SS).
+* ***Time_Rec(Min)***: Number of minutes the object is being tracked (MM in HH:MM:SS).
+* ***Time_Rec(Sec)***: Number of secondsthe object is being tracked (SS in HH:MM:SS).
+* ***Total_Sec_Rec***: A calculation (in seconds) of the duration of how long the object is being tracked for. 
 * ***Description***: A visual description of the object being tracked.
+* ***Beginning***: True and False value whether an object is present at the beginning of the video.
+* ***Other_Room***: True and False value whether an object is in another room and cannot be seen.
+* ***Chair***: True and False value whether an object (or active region) is a chair.
+* ***Total_People***: An integer describing how many people the user can see in the video.
 #### Metadata
 * ***FileName***: Name of the video
 * ***FileType***: Filetype of the video (MP4, AVI, MOV, ect.)
