@@ -97,6 +97,7 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 * ***Height(px)*** : Video source height in pixels
 * ***FrameRate***: Framerate (frames per second) the video is recorded at
 * ***HandlerDescription***: A Handler description of the video. This is useful for defining what type of camera was used.
+* ***PeopleTrackerVersion***: A floating point version to help identify the software version within the data.
 
 ***
 
