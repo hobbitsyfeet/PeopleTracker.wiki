@@ -66,11 +66,9 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 ##### [3.5.5 Data Review and meaning](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#355-data-review-and-meaning)
 #### Video Data
 * ***Frame_Num***: The number of frame the row of data that was recorded. To get Time(seconds), use Frame_Num/FrameRate.
-* ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot)
-* ***Top_Loc***: A Pair of x and y coordinates at the top of the box, directly above the center.
-* ***Top_Perc***: The percentage of Height where the top Y coordinate is located.
-* ***Bottom_Loc***: A Pair of x and y coordinates at the bottom of the box, directly below the center.
-* ***Bottom_Perc***:The percentage of Height where the bottom Y coordinate is located.
+* <del> ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot). </del>  ***DEPRECIATED (OLD)***
+* ***Pixel_Loc_x***: x coordinates of the tracked location (the dot) (starts from 0 on the left and increases to the right)
+* ***Pixel_Loc_y***: y coordinates of the tracked location (the dot) (starts from 0 on the bottom and increases to the top)
 * ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
 * ***Perc_Y***: Percentage of Height where the y coordinate is located (top is 100%)
 * ***Region***: True or False if the dot exists in the region of that frame.
