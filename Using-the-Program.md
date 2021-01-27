@@ -41,7 +41,7 @@ and a ***Video Window*** with your video.
 * Click on the ***Information Window***. If information was being entered, space bar will type instead of activating.
 To avoid this, you can navigate to `read only` then activate and deactivate it. This is a work-around.
 ##### [3.4.2 Press Space bar or `Edit->Set Tracker`](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#342-press-space-bar-or-edit-set-tracker)
-* Press the `Space Bar` or `Edit->Set Tracker`
+* Press the `CTRL+Space Bar`/`Command+Space Bar` or `Edit->Set Tracker` `
 
 [Continue by Selecting a ROI box](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
 
@@ -123,5 +123,4 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 
 ***
 
-### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/_new#39-log-reports-and-bugs)
-##### [Coming Soon.]
+### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports)
