@@ -41,7 +41,7 @@ and a ***Video Window*** with your video.
 * Click on the ***Information Window***. If information was being entered, space bar will type instead of activating.
 To avoid this, you can navigate to `read only` then activate and deactivate it. This is a work-around.
 ##### [3.4.2 Press Space bar or `Edit->Set Tracker`](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#342-press-space-bar-or-edit-set-tracker)
-* Press the `Space Bar` or `Edit->Set Tracker`
+* Press the `CTRL+Space Bar`/`Command+Space Bar` or `Edit->Set Tracker` `
 
 [Continue by Selecting a ROI box](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#331-select-a-roi-box)
 
@@ -66,14 +66,23 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 ##### [3.5.5 Data Review and meaning](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Using-the-Program#355-data-review-and-meaning)
 #### Video Data
 * ***Frame_Num***: The number of frame the row of data that was recorded. To get Time(seconds), use Frame_Num/FrameRate.
-* ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot)
+* <del> ***Pixel_Loc***: A pair of x and y coordinates of the tracked location (the dot). </del>  ***DEPRECIATED (OLD)***
+* ***Pixel_Loc_x***: x coordinates of the tracked location (the dot) (starts from 0 on the left and increases to the right)
+* ***Pixel_Loc_y***: y coordinates of the tracked location (the dot) (starts from 0 on the bottom and increases to the top)
 * ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
-* ***Perc_Y***: Percentage of Height where the y coordinate is located (bottom is 100%)
+* ***Perc_Y***: Percentage of Height where the y coordinate is located (top is 100%)
 * ***Region***: True or False if the dot exists in the region of that frame.
 * ***Name***: Name of the person or Identifier of tracked object.
 * ***Sex***: The sex, male, female or other (neither) of the thing being tracked.
-* ***Total_Sec_Rec***: A calculation duration of how long the object is being tracked for.
+* ***Time_Rec(Hour)***: Number of hours the object is being tracked (HH in HH:MM:SS).
+* ***Time_Rec(Min)***: Number of minutes the object is being tracked (MM in HH:MM:SS).
+* ***Time_Rec(Sec)***: Number of secondsthe object is being tracked (SS in HH:MM:SS).
+* ***Total_Sec_Rec***: A calculation (in seconds) of the duration of how long the object is being tracked for. 
 * ***Description***: A visual description of the object being tracked.
+* ***Beginning***: True and False value whether an object is present at the beginning of the video.
+* ***Other_Room***: True and False value whether an object is in another room and cannot be seen.
+* ***Chair***: True and False value whether an object (or active region) is a chair.
+* ***Total_People***: An integer describing how many people the user can see in the video.
 #### Metadata
 * ***FileName***: Name of the video
 * ***FileType***: Filetype of the video (MP4, AVI, MOV, ect.)
@@ -88,6 +97,7 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 * ***Height(px)*** : Video source height in pixels
 * ***FrameRate***: Framerate (frames per second) the video is recorded at
 * ***HandlerDescription***: A Handler description of the video. This is useful for defining what type of camera was used.
+* ***PeopleTrackerVersion***: A floating point version to help identify the software version within the data.
 
 ***
 
@@ -113,5 +123,4 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 
 ***
 
-### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/_new#39-log-reports-and-bugs)
-##### [Coming Soon.]
+### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports)
