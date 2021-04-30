@@ -71,12 +71,18 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 * ***Pixel_Loc_y***: y coordinates of the tracked location (the dot) (starts from 0 on the bottom and increases to the top)
 * ***Perc_X***: Percentage of width where the x coordinate is located (right is 100%)
 * ***Perc_Y***: Percentage of Height where the y coordinate is located (top is 100%)
+* ***Max_Pixel_x***: Maximum width of the frame the user is working in. This can be different than the video resolution. 
+* ***Max_Pixel_y***: Maximum height of the frame the user is working in. This can be different than the video resolution. 
+* ***BBox_TopLeft_x***: The top left x of the bounding box relative to the bottom left being (0,0)
+* ***BBox_TopLeft_y***: The top left y of the bounding box relative to the bottom left being (0,0)
+* ***BBox_BottomRight_x***: The bottom right x of the bounding box relative to the bottom left being (0,0)
+* ***BBox_BottomRight_y***: The bottom right y of the bounding box relative to the bottom right being (0,0)
 * ***Region***: True or False if the dot exists in the region of that frame.
 * ***Name***: Name of the person or Identifier of tracked object.
 * ***Sex***: The sex, male, female or other (neither) of the thing being tracked.
 * ***Time_Rec(Hour)***: Number of hours the object is being tracked (HH in HH:MM:SS).
 * ***Time_Rec(Min)***: Number of minutes the object is being tracked (MM in HH:MM:SS).
-* ***Time_Rec(Sec)***: Number of secondsthe object is being tracked (SS in HH:MM:SS).
+* ***Time_Rec(Sec)***: Number of seconds the object is being tracked (SS in HH:MM:SS).
 * ***Total_Sec_Rec***: A calculation (in seconds) of the duration of how long the object is being tracked for. 
 * ***Description***: A visual description of the object being tracked.
 * ***Beginning***: True and False value whether an object is present at the beginning of the video.
