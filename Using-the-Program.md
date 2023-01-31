@@ -130,3 +130,11 @@ To avoid this, you can navigate to `read only` then activate and deactivate it. 
 ***
 
 ### [3.9 Log reports and Bugs](https://github.com/hobbitsyfeet/PeopleTracker/wiki/Crash-Logs-and-Bug-Reports)
+
+### 4.0 [Per-Frame labeling]()
+While tracking, if read only is not Enabled, you can use left and right arrow keys to go back and overwrite the tracker. If you need to undo a point, place the tracker into Read Only mode and refer to 4.1 on how to undo a tracker label.
+
+### 4.1 [Undoing tracked labels]
+To remove or undo a tracked label press the backspace button. This will remove the tracker up to and including the frame you are currently on. If you do not like the current tracked frame, press backspace and it will remove that frame on the selected tracker.
+
+One backspace will delete 2 frames, the current frame and one frame before.
